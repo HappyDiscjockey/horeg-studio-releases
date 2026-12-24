@@ -1,0 +1,82 @@
+HOREG STUDIO — Proprietary Software License
+Copyright (C) 2026 HOREG STUDIO. All rights reserved.
+
+1. OWNERSHIP
+
+HOREG STUDIO is proprietary software owned exclusively by HOREG STUDIO.
+All source code, object code, DSP engines, plugins, build scripts, artwork,
+documentation and sound packs in this repository are the exclusive property of
+HOREG STUDIO. No other copyright holder, vendor or contributor holds rights
+in this work, and no relicensing permission from any third party is required or
+recorded here.
+
+2. LICENCE GRANT
+
+Subject to payment of the applicable fee and to the terms of purchase, HOREG
+STUDIO grants the buyer a personal, non-exclusive, non-transferable,
+revocable licence to install and use one copy of the software per licensed seat
+for its intended purpose. Nothing in this licence grants any right in the source
+code.
+
+3. RESTRICTIONS
+
+You may not, and may not permit anyone else to:
+
+  a) copy, distribute, publish, rent, lease, lend, sublicense or sell the
+     software, in whole or in part, except as expressly permitted in writing by
+     HOREG STUDIO;
+  b) reverse engineer, decompile, disassemble, decrypt or otherwise attempt to
+     derive the source code, algorithms or file formats of the software, except
+     to the extent such restriction is prohibited by applicable law;
+  c) modify, adapt, translate or create derivative works of the software;
+  d) remove, obscure or alter any copyright, trademark, licence or proprietary
+     notice in the software or its documentation;
+  e) use the software to develop a competing product, or use its file formats,
+     plugin identifiers or preset formats to build an interoperable clone;
+  f) circumvent, disable or tamper with any licence check, hardware binding,
+     signature verification or download authorisation in the software.
+
+4. SOURCE CODE
+
+The source code is not distributed. No source archive, build tree, version
+control history or debug symbol is provided with any purchase, download, order
+receipt or update. Possession of a binary does not grant any right in the source
+code.
+
+Delivery of the software does not place it in the public domain and does not make
+it free or open-source software.
+
+5. THIRD-PARTY COMPONENTS
+
+The software includes certain third-party libraries listed in
+THIRD_PARTY_NOTICES.md, each governed by its own licence. Those licences apply to
+those libraries only. They do not apply to HOREG STUDIO's own code, and
+nothing in this licence grants rights in a third-party component beyond what its
+own licence allows.
+
+6. UPDATES AND SUPPORT
+
+Updates, upgrades and support are provided at HOREG STUDIO's discretion and
+may be subject to additional terms.
+
+7. TERMINATION
+
+This licence terminates automatically if you breach any of its terms. On
+termination you must stop using the software and destroy all copies in your
+possession. Sections 1, 3, 4 and 8 survive termination.
+
+8. WARRANTY AND LIABILITY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL HOREG
+STUDIO BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
+THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+9. GOVERNING LAW
+
+This licence is governed by the laws of the Republic of Indonesia, without regard
+to its conflict-of-law rules.
+
+Contact: HOREG STUDIO — https://happydiscjockey.my.id
